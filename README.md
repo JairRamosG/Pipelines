@@ -2,7 +2,6 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Data%20Pipelines-Batch%20%7C%20Streaming%20%7C%20ML%20%7C%20ETL-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Stack-PySpark%20%7C%20Airflow%20%7C%20Kafka%20%7C%20DuckDB-orange?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Status-Reference%20Architecture-brightgreen?style=for-the-badge"/>
 </div>
 
